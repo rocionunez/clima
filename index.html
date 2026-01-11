@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Clima</title>
+</head>
+<body>
+    <div class="container bg">
+        <h1 class="title">Clima</h1>
+        <div class="form__layout form__label form__bg"> 
+            <div class="weather gap">
+                <label for="weather">Clima: </label>
+                <select name="weather" id="weather" class="form__input" required>
+                    <option value="Soleado">Soleado</option>
+                    <option value="Ventoso">Ventoso</option>
+                    <option value="Lluvioso">Lluvioso</option>
+                    <option value="Nublado">Nublado</option>
+                    <option value="Nevado">Nevado</option>
+                </select>
+                <label for="temperature">Temperatura en °C:</label>
+                <input type="number" name="temperature" id="temperature" min="-50" max="40" value="27" class="form__input" required>
+            </div>
+                <button id="my-submit" class="button">Generar</button>
+        </div>
+        <div id="card__container"></div>
+    </div>
+    <script src="https://kit.fontawesome.com/4cd51ffab3.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

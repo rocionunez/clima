@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* -*-*-*-*-*-*- BASE -*-*-*-*-*-*- */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap:1.5rem;
+    height: 100vh;
+}
+.bg {
+    background-image: url(../img/bg-3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    image-rendering: pixelated;
+}
+.title {
+    font-size: 3rem;
+    color: beige;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black
+}
+/* -*-*-*-*-*-*- FORM -*-*-*-*-*-*- */
+/* -*-*-*-*-*-*- LAYOUT -*-*-*-*-*-*- */
+.gap {
+    margin-top: .5rem;
+    margin-bottom: .5rem;
+}
+.form__layout {
+    text-align: center;
+}
+/* -*-*-*-*-*-*- BASE -*-*-*-*-*-*- */
+.form__label {
+    font-size: 1.2rem;
+}
+.form__input {
+    height: 2rem;
+    padding: .2rem;
+}
+.form__bg {
+    background: hsl(0, 100%, 99%, .5);
+    border-radius: 12px;
+    padding: .7rem;
+}
+/* -*-*-*-*-*-*- BUTTON -*-*-*-*-*-*- */
+.button {
+    padding: .5rem;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    background-color: aliceblue;
+}
+/* -*-*-*-*-*-*- CARDS -*-*-*-*-*-*- */
+/* -*-*-*-*-*-*- BASE -*-*-*-*-*-*- */
+.card {
+    width: max(16vw, 300px);
+    height: max(35vh, 500px);
+    border-radius: 12px;
+    
+}
+.card__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card__layout {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.card__overlay {
+    width: max(16vw, 300px);
+    height: max(35vh, 500px);
+    border-radius: 12px;
+    backdrop-filter: brightness(.7);
+}
+.card__location {
+    color: beige;
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black ;
+    font-size: 1.5rem;
+}
+/* -*-*-*-*-*-*- BACKGROUNDS -*-*-*-*-*-*- */
+.soleado {
+    background-image: url(../img/sunny-2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.ventoso {
+    background-image: url(../img/windy.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.lluvioso {
+    background-image: url(../img/rainy-2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.nublado {
+    background-image: url(../img/cloudy.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.nevado {
+    background-image: url(../img/snowy.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* -*-*-*-*-*-*- TEXTS -*-*-*-*-*-*- */
+/* -*-*-*-*-*-*- TEMP -*-*-*-*-*-*- */
+
+.card__temp{
+    color: lightgray;
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black;
+    font-size: 2rem;
+}
+
+/* -*-*-*-*-*-*- WEATHER-*-*-*-*-*-*- */
+.card__weather--soleado {
+    color: beige;
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black;
+    font-size: 3rem;
+}
+.card__weather--ventoso {
+    color: rgb(174, 198, 224);
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black;
+    font-size: 3rem;
+}
+.card__weather--lluvioso {
+    color:rgb(160, 184, 207);
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black;
+    font-size: 3rem;
+}
+.card__weather--nublado {
+    color:lightsteelblue;
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black;
+    font-size: 3rem;
+}
+.card__weather--nevado {
+    color: lightgrey;
+    text-shadow: 1px 1px 2px black, -1px -1px 2px black;
+    font-size: 3rem;
+}
